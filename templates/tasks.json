@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "_comment": "Generic OpenForgeAi task runner template. Replace the placeholder commands with your real tooling. Vendor-neutral; no project specifics.",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "echo 'replace with your build command'",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "test-sil",
+      "type": "shell",
+      "command": "echo 'replace with your software-in-the-loop test suite'",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "lint",
+      "type": "shell",
+      "command": "echo 'replace with your linter/formatter check'",
+      "problemMatcher": []
+    },
+    {
+      "label": "hw-gen-base",
+      "type": "shell",
+      "command": "echo 'replace with your deterministic board-base generator'",
+      "problemMatcher": []
+    },
+    {
+      "label": "hw-audit-gates",
+      "type": "shell",
+      "command": "echo 'replace with your DRC/LVS/fabrication gate battery'",
+      "problemMatcher": []
+    },
+    {
+      "label": "prepublish-scan",
+      "type": "shell",
+      "command": "echo 'replace with: case-insensitive scan for private terms; must print 0 occurrences'",
+      "problemMatcher": []
+    }
+  ]
+}
