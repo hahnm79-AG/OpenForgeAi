@@ -82,6 +82,7 @@ OpenForgeAi/
 ├── LICENSE                # MIT
 ├── governance/            # agent protocol, audit cycle, ROI filter, IP guardrail
 ├── hardware/              # EDA-as-code + deterministic base + fab gates + 3D/case
+│   └── integrations/      # how to drive external tools (e.g. Kelvin MCP router)
 ├── firmware/              # embedded C standard, watchdog, fail-safe, SIL/HIL
 ├── software/              # UI↔HW contract, anti-freeze pattern, diagnostics
 └── templates/             # generic AGENTS.md / CLAUDE.md / tasks.json + example

@@ -64,6 +64,19 @@ Run a fixed battery of gates and treat any un-evaluable gate as **not passing**:
   keep cable entries sealed (glands) and bench a watertight/ingress check before
   calling an enclosure "rated".
 
+## External tool integrations
+
+Assisted routing and other external tools plug in as **reviewed stages**, never as
+the authority. They are separate programs you install yourself; none of their code
+lives here. See [`integrations/`](integrations/):
+
+- [`integrations/kelvin-mcp/`](integrations/kelvin-mcp/) — driving the third-party
+  [Kelvin](https://github.com/hridaya423/kelvin) autorouter (GPL-3.0, **external use
+  only**) as an MCP server in the Hybrid Fail-Closed flow: deterministic base →
+  assisted group routing → manual last-mile (dense nets / differential pairs) →
+  mandatory final audit. Includes bench-proven pitfalls and upstream improvement
+  drafts.
+
 ## Field robustness checklist (vendor-neutral)
 
 - Vibration, surge and temperature per a recognized environmental standard.
